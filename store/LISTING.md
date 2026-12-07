@@ -4,7 +4,7 @@ Everything to paste into addons.mozilla.org (AMO) and the Chrome Web Store (CWS)
 Images are in this folder: `screenshots/<lang>/` (1280×800), `promo-tile-440x280-<lang>.png`,
 `marquee-1400x560-<lang>.png`. They are rendered from `tools/` (see `tools/README.md`).
 
-Upload `web-ext-artifacts/timebox_for_youtube-<version>.zip` to both stores.
+Upload `web-ext-artifacts/finish_line_for_youtube-<version>.zip` to both stores.
 
 ---
 
@@ -12,7 +12,7 @@ Upload `web-ext-artifacts/timebox_for_youtube-<version>.zip` to both stores.
 
 | Field | Value |
 | --- | --- |
-| Name | Timebox for YouTube (comes from the manifest) |
+| Name | Finish Line for YouTube (comes from the manifest) |
 | Category (AMO) | Social & Communication, or Other |
 | Category (CWS) | Productivity → Workflow & Planning (or "Well-being" if offered) |
 | Language | English (default), French |

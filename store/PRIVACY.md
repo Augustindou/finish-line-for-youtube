@@ -1,6 +1,6 @@
-# Privacy policy: Timebox for YouTube
+# Privacy policy: Finish Line for YouTube
 
-Timebox for YouTube does not collect, transmit, sell or share any personal data.
+Finish Line for YouTube does not collect, transmit, sell or share any personal data.
 
 **What is stored, and where.** The extension saves three things with the browser's local
 extension storage (`storage.local`), on your device only:
