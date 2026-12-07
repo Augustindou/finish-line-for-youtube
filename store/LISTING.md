@@ -29,33 +29,33 @@ Upload `web-ext-artifacts/timebox_for_youtube-<version>.zip` to both stores.
 
 Set an end time before you start: YouTube only shows videos that finish in time, then takes a break as long as you watched.
 
-### Description
+### Description (plain text: the Chrome Web Store shows no formatting)
 
-Inspired by the "set an end time" idea from ClockwiseTV: decide when YouTube ends *before* you start.
+Inspired by the "set an end time" idea from ClockwiseTV: decide when YouTube ends before you start.
 
-**How it works**
+HOW IT WORKS
 
 • When you open YouTube, pick a duration or an end time. The two stay in sync: change one and the other follows.
 • During the session, videos that would not finish before the end time are hidden, along with Shorts and live streams. Autoplay is cancelled.
 • Calm mode (optional) hides comments, suggestions and live chat next to the video, so you watch what you came for.
 • A small pill shows how much time is left.
 
-**A gentle, fun ending**
+A GENTLE, FUN ENDING
 
 • If a video ends with only a few minutes left, the session ends there.
 • If you're in the middle of a video at the end time, you get a few minutes of grace to finish it.
 • Then a festive end screen: confetti, how long you watched, how many videos, and an idea for what to do next.
 
-**A real break**
+A REAL BREAK
 
 • Afterwards, YouTube stays locked for as long as the session lasted. No "one more" button.
 
-**Optional limits**
+OPTIONAL LIMITS
 
 • Opening hours ("YouTube only from 18:00 to 22:00") and a daily budget ("60 min per day").
-• Settings can't be loosened during a session or a lock.
+• Limits can't be loosened during a session or a lock.
 
-**Your data stays with you**
+YOUR DATA STAYS WITH YOU
 
 • A 7-day history in the toolbar popup.
 • Everything is stored locally in your browser. Nothing is collected or sent anywhere.
@@ -70,33 +70,33 @@ Not affiliated with or endorsed by YouTube, Google or ClockwiseTV.
 
 Choisis une heure de fin : YouTube ne montre que les vidéos qui finissent à temps, puis fait une pause aussi longue.
 
-### Description
+### Description (plain text: the Chrome Web Store shows no formatting)
 
-Inspirée de l'idée « set an end time » de ClockwiseTV : décide quand YouTube s'arrête *avant* de commencer.
+Inspirée de l'idée « set an end time » de ClockwiseTV : décide quand YouTube s'arrête avant de commencer.
 
-**Comment ça marche**
+COMMENT ÇA MARCHE
 
 • En ouvrant YouTube, choisis une durée ou une heure de fin. Les deux restent liées : change l'une, l'autre suit.
 • Pendant la session, les vidéos qui ne finiraient pas à temps sont masquées, ainsi que les Shorts et les directs. L'autoplay est annulé.
 • Le mode calme (optionnel) masque les commentaires, les suggestions et le chat à côté de la vidéo.
 • Une petite pastille affiche le temps restant.
 
-**Une fin douce et festive**
+UNE FIN DOUCE ET FESTIVE
 
 • Si une vidéo se termine alors qu'il ne reste que quelques minutes, la session s'arrête là.
 • Si tu es au milieu d'une vidéo à l'heure de fin, tu as quelques minutes de rab pour la finir.
 • Ensuite, un écran de fin : confettis, temps passé, nombre de vidéos et une idée de quoi faire.
 
-**Une vraie pause**
+UNE VRAIE PAUSE
 
 • YouTube reste ensuite verrouillé aussi longtemps que la session a duré. Pas de bouton « encore une ».
 
-**Limites optionnelles**
+LIMITES OPTIONNELLES
 
 • Plages horaires (« YouTube seulement de 18:00 à 22:00 ») et budget du jour (« 60 min par jour »).
-• Les réglages ne peuvent pas être assouplis pendant une session ou un verrou.
+• Les limites ne peuvent pas être assouplies pendant une session ou un verrou.
 
-**Tes données restent chez toi**
+TES DONNÉES RESTENT CHEZ TOI
 
 • Un historique sur 7 jours dans le popup de l'extension.
 • Tout est stocké localement dans ton navigateur. Rien n'est collecté ni envoyé.
