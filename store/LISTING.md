@@ -16,7 +16,7 @@ Upload `web-ext-artifacts/timebox_for_youtube-<version>.zip` to both stores.
 | Category (AMO) | Social & Communication, or Other |
 | Category (CWS) | Productivity → Workflow & Planning (or "Well-being" if offered) |
 | Language | English (default), French |
-| License (AMO) | MIT, or whatever is in the repository's LICENSE |
+| License (AMO) | MIT License |
 | Homepage / support | https://github.com/Augustindou/timebox-for-youtube |
 | Privacy policy | https://github.com/Augustindou/timebox-for-youtube/blob/main/store/PRIVACY.md |
 | Tags (AMO) | productivity, youtube, focus, time management, digital wellbeing |
@@ -60,7 +60,7 @@ Inspired by the "set an end time" idea from ClockwiseTV: decide when YouTube end
 • A 7-day history in the toolbar popup.
 • Everything is stored locally in your browser. Nothing is collected or sent anywhere.
 
-Not affiliated with or endorsed by YouTube or Google.
+Not affiliated with or endorsed by YouTube, Google or ClockwiseTV.
 
 ---
 
@@ -101,7 +101,7 @@ Inspirée de l'idée « set an end time » de ClockwiseTV : décide quand YouTub
 • Un historique sur 7 jours dans le popup de l'extension.
 • Tout est stocké localement dans ton navigateur. Rien n'est collecté ni envoyé.
 
-Extension non affiliée à YouTube ni à Google.
+Extension non affiliée à YouTube, Google ou ClockwiseTV.
 
 ---
 

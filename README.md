@@ -91,3 +91,8 @@ npx web-ext sign --channel=listed --api-key=VOTRE_JWT_ISSUER --api-secret=VOTRE_
 
 **Chrome Web Store (5 $ une fois).** Developer Dashboard → « New item », envoyer le même
 zip, puis remplir la fiche, les images et l'onglet « Privacy » avec `store/LISTING.md`.
+
+## Licence
+
+[MIT](LICENSE). Non affiliée à YouTube, Google ou ClockwiseTV ; seule l'idée de choisir
+une heure de fin vient de ClockwiseTV.
