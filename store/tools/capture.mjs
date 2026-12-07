@@ -14,6 +14,9 @@ async function shot(url, w, h, wait, file) {
   await cdp("Emulation.setDeviceMetricsOverride", { width: w, height: h, deviceScaleFactor: 1, mobile: false });
   await cdp("Page.navigate", { url });
   await sleep(wait);
+  // Never save an error page: the page must be ours and its fonts loaded.
+  const ok = await cdp("Runtime.evaluate", { expression: `location.protocol === "http:" && !!document.querySelector("h1") && document.fonts.status === "loaded"`, returnByValue: true });
+  if (ok.result?.result?.value !== true) throw new Error(`page not ready: ${url}`);
   const r = await cdp("Page.captureScreenshot", { format: "png", clip: { x: 0, y: 0, width: w, height: h, scale: 1 } });
   writeFileSync(file, Buffer.from(r.result.data, "base64"));
   console.log(file);

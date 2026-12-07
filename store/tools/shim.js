@@ -1,5 +1,6 @@
 // Fake WebExtension APIs + a fixed clock, for rendering store screenshots.
 (() => {
+  try { sessionStorage.clear(); } catch {} // the end screen throws confetti once per session
   const params = new URLSearchParams(location.search);
   const lang = params.get("lang") || "en";
   const xhr = new XMLHttpRequest();

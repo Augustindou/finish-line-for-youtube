@@ -15,5 +15,9 @@ PROFILE=$(mktemp -d)
 python3 -m http.server 8767 >/dev/null 2>&1 & SERVER=$!
 "$CHROME" --headless=new --remote-debugging-port=9334 --user-data-dir="$PROFILE" --hide-scrollbars about:blank >/dev/null 2>&1 & BROWSER=$!
 trap 'kill $SERVER $BROWSER 2>/dev/null; rm -rf "$PROFILE" ext popup.html' EXIT
-sleep 3
+# Wait until both the page server and Chromium answer.
+for url in http://localhost:8767/shell.html http://localhost:9334/json/version; do
+  for _ in $(seq 50); do curl -sf -o /dev/null "$url" && break; sleep 0.2; done
+  curl -sf -o /dev/null "$url" || { echo "not reachable: $url" >&2; exit 1; }
+done
 node capture.mjs "$EXT/store"
