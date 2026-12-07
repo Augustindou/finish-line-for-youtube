@@ -18,8 +18,8 @@ Upload `web-ext-artifacts/finish_line_for_youtube-<version>.zip` to both stores.
 | Category (CWS) | Productivity → Workflow & Planning (or "Well-being" if offered) |
 | Language | English (default), French |
 | License (AMO) | MIT License |
-| Homepage / support | https://github.com/Augustindou/timebox-for-youtube |
-| Privacy policy | https://github.com/Augustindou/timebox-for-youtube/blob/main/store/PRIVACY.md |
+| Homepage / support | https://github.com/Augustindou/finish-line-for-youtube |
+| Privacy policy | https://github.com/Augustindou/finish-line-for-youtube/blob/main/store/PRIVACY.md |
 | Tags (AMO) | productivity, youtube, focus, time management, digital wellbeing |
 
 ---

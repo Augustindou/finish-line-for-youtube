@@ -17,4 +17,4 @@ its screens, inside your browser.
 
 **Deleting your data.** Removing the extension deletes all of it.
 
-**Contact.** Open an issue at https://github.com/Augustindou/timebox-for-youtube/issues.
+**Contact.** Open an issue at https://github.com/Augustindou/finish-line-for-youtube/issues.
