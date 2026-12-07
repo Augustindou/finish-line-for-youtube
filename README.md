@@ -1,98 +1,114 @@
 # Timebox for YouTube
 
-Extension pour Firefox / Zen et Chrome, inspirée du « set an end time » de ClockwiseTV.
-L'interface suit la langue du navigateur : français ou anglais.
+*[Français](README.fr.md)*
 
-## Ce qu'elle fait
+> This project is written by [Claude](https://claude.ai) (Anthropic's AI), with Claude Code,
+> from Augustin's ideas and feedback.
 
-- **Écran de départ.** En ouvrant YouTube, un écran demande « Combien de temps pour
-  YouTube ? ». On y règle soit une **durée** (en petit, en haut), soit une **heure de fin**
-  (en grand, au milieu), et les deux restent liées. Le même réglage est accessible depuis
-  l'icône de l'extension.
-- **Pendant la session :**
-  - YouTube masque les vidéos qui ne finiraient pas avant l'heure de fin, ainsi que les
-    Shorts et les directs. La liste n'est re-filtrée qu'une fois par minute.
-  - L'autoplay est annulé.
-  - Le **mode calme** masque les commentaires et les suggestions à côté de la vidéo.
-  - Une pastille affiche le temps restant.
-- **Fin de session :**
-  - Si une vidéo se termine alors qu'il reste moins de 3 min, la session s'arrête là.
-  - Si une vidéo est en cours à l'heure de fin et qu'elle peut finir dans les 5 min de
-    rab, on la laisse finir, avec un message refermable.
-  - Un écran de fin festif s'affiche ensuite : confettis, temps passé, nombre de vidéos
-    et une idée de quoi faire.
-- **Verrou.** YouTube est ensuite verrouillé aussi longtemps que la session a duré, sans
-  bouton pour relancer.
-- **Plages horaires et budget du jour (optionnels).** Par exemple « YouTube seulement de
-  18:00 à 22:00 » ou « 60 min par jour au maximum ». En dehors, YouTube fait une pause.
-  Quand l'un des deux est réglé, « continuer sans session » disparaît.
-- **Historique.** Le popup affiche le temps passé aujourd'hui et sur 7 jours, avec un
-  graphique.
-- **Badge.** Il affiche le temps restant en vert, puis le verrou en rouge.
-- **Réglages.** Le mode calme se change à tout moment. Les autres réglages ne se
-  modifient qu'en dehors d'une session, d'un verrou ou d'une pause.
+A Firefox / Zen and Chrome extension: set an end time before you open YouTube. Only
+videos that finish in time are shown, then YouTube takes a break for as long as you
+watched.
 
-## Installer
+Inspired by [ClockwiseTV](https://www.clockwisetv.com)'s "set an end time" feature, which
+limits the videos shown so you stay within your allowed time, as presented by Hank Green
+in [this video](https://youtu.be/oe2fTSL85jA).
+
+The interface follows the browser's language: English, or French.
+
+![Pick an end time before you start](store/screenshots/en/1-start.png)
+
+## What it does
+
+- **Start screen.** When you open YouTube, a screen asks "How much YouTube?". Set either
+  a **duration** (small, on top) or an **end time** (big, in the middle). The two stay
+  in sync. The same picker is in the toolbar popup.
+- **During the session:**
+  - Videos that would not finish before the end time are hidden, along with Shorts and
+    live streams. The list is re-filtered at most once a minute.
+  - Autoplay is cancelled.
+  - **Calm mode** hides comments, suggestions and live chat next to the video.
+  - A pill shows the time left.
+- **End of the session:**
+  - If a video ends with less than 3 min left, the session ends there.
+  - If a video is playing at the end time and can finish within the 5 min grace period,
+    it may finish, with a dismissable message.
+  - Then a festive end screen: confetti, time spent, number of videos, and an idea for
+    what to do next.
+- **Lock.** YouTube then stays locked for as long as the session lasted, with no button
+  to start again.
+- **Opening hours and daily budget (optional).** For example "YouTube only from 18:00 to
+  22:00" or "60 min a day at most". Outside them, YouTube takes a break. When either is
+  set, "continue without a session" disappears.
+- **History.** The popup shows time spent today and over 7 days, with a chart.
+- **Badge.** It shows the time left in green, then the lock in red.
+- **Settings.** Calm mode can change at any time. The other settings only change outside
+  a session, a lock or a break.
+
+Everything is stored locally in the browser; nothing is collected or sent anywhere (see
+the [privacy policy](store/PRIVACY.md)).
+
+## Install
 
 ### Zen / Firefox
 
-- **Pour tester** (disparaît au redémarrage) : ouvrir `about:debugging#/runtime/this-firefox`,
-  cliquer sur « Charger un module complémentaire temporaire… » et choisir `manifest.json`.
-  Après une modification, cliquer sur « Recharger », puis recharger les onglets YouTube.
-- **De façon permanente** : signer l'extension en « non listé » (gratuit, sans publication) :
+- **To try it** (gone after a restart): open `about:debugging#/runtime/this-firefox`,
+  click "Load Temporary Add-on…" and pick `manifest.json`. After a change, click
+  "Reload", then reload the YouTube tabs.
+- **Permanently**, before it is on addons.mozilla.org: sign it as "unlisted" (free, not
+  published):
   ```bash
-  npx web-ext sign --channel=unlisted --api-key=VOTRE_JWT_ISSUER --api-secret=VOTRE_JWT_SECRET
+  npx web-ext sign --channel=unlisted --api-key=YOUR_JWT_ISSUER --api-secret=YOUR_JWT_SECRET
   ```
-  Les clés se créent sur https://addons.mozilla.org/developers/addon/api/key/ . Ensuite,
-  dans `about:addons`, cliquer sur la roue dentée, puis « Installer un module depuis un
-  fichier… », et choisir le `.xpi` signé.
+  Create the keys at https://addons.mozilla.org/developers/addon/api/key/ . Then in
+  `about:addons`, click the gear, "Install Add-on From File…", and pick the signed `.xpi`.
 
 ### Chrome / Chromium / Brave
 
-1. Ouvrir `chrome://extensions` et activer le « Mode développeur ».
-2. Cliquer sur « Charger l'extension non empaquetée » et choisir ce dossier.
+1. Open `chrome://extensions` and turn on "Developer mode".
+2. Click "Load unpacked" and pick this folder.
 
-L'extension reste installée. Chrome signale juste deux clés propres à Firefox
-(`browser_specific_settings`, `background.scripts`), ce qui est sans effet.
+Chrome warns about two Firefox-only keys (`browser_specific_settings`,
+`background.scripts`); they have no effect.
 
-## Développement
+## Development
 
 ```bash
 npx web-ext lint
 npx web-ext build --overwrite-dest
 ```
 
-- Une seule base de code en Manifest V3. `common.js` définit `browser = chrome` sous Chrome.
-- L'arrière-plan n'a aucun minuteur : une alarme le réveille à chaque minute et aux
-  échéances.
-- Les sélecteurs YouTube sont regroupés en haut de `content.js` (`ITEM`, `BADGE`) et dans
-  `content.css` (Shorts, mode calme).
-- La police Nunito (SIL OFL, voir `fonts/OFL.txt`) est incluse dans l'extension.
-- `web-ext-config.mjs` exclut du paquet le README et le dossier `store/`.
+- One Manifest V3 codebase. `common.js` sets `browser = chrome` on Chrome.
+- The background has no timers: an alarm wakes it at each minute boundary and at
+  deadlines.
+- YouTube selectors are grouped at the top of `content.js` (`ITEM`, `BADGE`) and in
+  `content.css` (Shorts, calm mode).
+- Translations are in `_locales/en` (default) and `_locales/fr`.
+- The Nunito font (SIL OFL, see `fonts/OFL.txt`) is bundled.
+- `web-ext-config.mjs` keeps the READMEs and `store/` out of the package.
 
-## Publier
+## Publishing
 
-Tout ce qu'il faut pour les stores est dans [`store/`](store/) :
+Everything the stores need is in [`store/`](store/):
 
-- [`store/LISTING.md`](store/LISTING.md) : nom, résumé, description en anglais et en
-  français, catégories, justification des permissions et réponses à l'onglet
-  « Privacy » du Chrome Web Store ;
-- [`store/PRIVACY.md`](store/PRIVACY.md) : la politique de confidentialité ;
-- `store/screenshots/en|fr/` : 5 captures en 1280×800, plus la tuile promo (440×280) et
-  le bandeau (1400×560) ;
-- `store/tools/render.sh` : régénère ces images depuis le code de l'extension.
+- [`store/LISTING.md`](store/LISTING.md): name, summary and description in English and
+  French, categories, permission justifications, and answers for the Chrome Web Store's
+  "Privacy" tab;
+- [`store/PRIVACY.md`](store/PRIVACY.md): the privacy policy;
+- `store/screenshots/en|fr/`: 5 screenshots at 1280×800, plus the promo tile (440×280)
+  and the marquee (1400×560);
+- `store/tools/render.sh`: re-renders those images from the extension code.
 
-**Firefox (addons.mozilla.org, gratuit).** Developer Hub → « Submit a New Add-on » →
-« On this site », puis envoyer le zip de `web-ext-artifacts/`. Pour les mises à jour :
+**Firefox (addons.mozilla.org, free).** Developer Hub → "Submit a New Add-on" → "On this
+site", then upload the zip from `web-ext-artifacts/`. For updates:
 
 ```bash
-npx web-ext sign --channel=listed --api-key=VOTRE_JWT_ISSUER --api-secret=VOTRE_JWT_SECRET
+npx web-ext sign --channel=listed --api-key=YOUR_JWT_ISSUER --api-secret=YOUR_JWT_SECRET
 ```
 
-**Chrome Web Store (5 $ une fois).** Developer Dashboard → « New item », envoyer le même
-zip, puis remplir la fiche, les images et l'onglet « Privacy » avec `store/LISTING.md`.
+**Chrome Web Store ($5 once).** Developer Dashboard → "New item", upload the same zip,
+then fill in the listing, images and "Privacy" tab from `store/LISTING.md`.
 
-## Licence
+## License
 
-[MIT](LICENSE). Non affiliée à YouTube, Google ou ClockwiseTV ; seule l'idée de choisir
-une heure de fin vient de ClockwiseTV.
+[MIT](LICENSE). Not affiliated with YouTube, Google or ClockwiseTV; only the idea of
+picking an end time comes from ClockwiseTV.

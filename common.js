@@ -24,7 +24,7 @@ var JAT = (() => {
 
   // --- text ------------------------------------------------------------------
 
-  // t("pillEnds", "16:30", "12 min") -> "Fin à 16:30 · reste 12 min" (from _locales).
+  // t("pillEnds", "16:30", "12 min") -> "Ends at 16:30 · 12 min left" (from _locales).
   const t = (key, ...subs) => browser.i18n.getMessage(key, subs.map(String)) || key;
 
   const pad = (n) => String(n).padStart(2, "0");
