@@ -29,11 +29,18 @@
     "yt-lockup-view-model",
     ".ytp-videowall-still",
     ".ytp-modern-videowall-still",
+    // m.youtube.com (Firefox for Android)
+    "ytm-video-with-context-renderer",
+    "ytm-compact-video-renderer",
+    "ytm-rich-item-renderer",
+    "ytm-playlist-video-renderer",
+    "ytm-playlist-panel-video-renderer",
   ].join(",");
 
   // Where YouTube writes the "12:34" badge, across its old and new layouts.
   const BADGE = [
     "ytd-thumbnail-overlay-time-status-renderer",
+    "ytm-thumbnail-overlay-time-status-renderer",
     "yt-thumbnail-badge-view-model",
     "badge-shape",
     ".yt-badge-shape__text",

@@ -5,7 +5,7 @@
 > This project is written by [Claude](https://claude.ai) (Anthropic's AI), with Claude Code,
 > from Augustin's ideas and feedback.
 
-A Firefox / Zen and Chrome extension: set an end time before you open YouTube. Only
+A Firefox / Zen (desktop and Android) and Chrome extension: set an end time before you open YouTube. Only
 videos that finish in time are shown, then YouTube takes a break for as long as you
 watched.
 
@@ -62,6 +62,18 @@ the [privacy policy](store/PRIVACY.md)).
   Create the keys at https://addons.mozilla.org/developers/addon/api/key/ . Then in
   `about:addons`, click the gear, "Install Add-on From File…", and pick the signed `.xpi`.
 
+### Firefox for Android
+
+Works on `m.youtube.com`, the site Firefox for Android opens (YouTube Music is left
+alone). Install it from addons.mozilla.org once it is published. To try a local copy
+on a phone plugged in over USB, with USB debugging on:
+
+```bash
+npx web-ext run -t firefox-android --android-device=DEVICE_ID
+```
+
+The popup (session, history, settings) is in Firefox's menu → Extensions.
+
 ### Chrome / Chromium / Brave
 
 1. Open `chrome://extensions` and turn on "Developer mode".
@@ -81,7 +93,7 @@ npx web-ext build --overwrite-dest
 - The background has no timers: an alarm wakes it at each minute boundary and at
   deadlines.
 - YouTube selectors are grouped at the top of `content.js` (`ITEM`, `BADGE`) and in
-  `content.css` (Shorts, calm mode).
+  `content.css` (Shorts, calm mode), for both www.youtube.com and m.youtube.com.
 - Translations are in `_locales/en` (default) and `_locales/fr`.
 - The Nunito font (SIL OFL, see `fonts/OFL.txt`) is bundled.
 - `web-ext-config.mjs` keeps the READMEs and `store/` out of the package.

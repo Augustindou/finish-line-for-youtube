@@ -6,6 +6,11 @@ body {
   font: 14px/1.4 var(--font);
 }
 
+/* Firefox for Android opens the popup as a full-screen page: fill the width, centred. */
+@media (pointer: coarse) and (min-width: 340px) {
+  body { width: auto; max-width: 440px; margin: 0 auto; padding-bottom: 24px; }
+}
+
 main {
   display: flex;
   flex-direction: column;

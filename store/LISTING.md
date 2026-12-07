@@ -13,7 +13,8 @@ Upload `web-ext-artifacts/finish_line_for_youtube-<version>.zip` to both stores.
 | Field | Value |
 | --- | --- |
 | Name | Finish Line for YouTube (comes from the manifest) |
-| Category (AMO) | Social & Communication, or Other |
+| Category (AMO) | Photos, Music & Videos (optionally Social & Communication) |
+| Platforms (AMO) | Firefox and Firefox for Android (works on www.youtube.com and m.youtube.com) |
 | Category (CWS) | Productivity → Workflow & Planning (or "Well-being" if offered) |
 | Language | English (default), French |
 | License (AMO) | MIT License |
@@ -39,6 +40,7 @@ HOW IT WORKS
 • During the session, videos that would not finish before the end time are hidden, along with Shorts and live streams. Autoplay is cancelled.
 • Calm mode (optional) hides comments, suggestions and live chat next to the video, so you watch what you came for.
 • A small pill shows how much time is left.
+• Works in Firefox on desktop and on Android.
 
 A GENTLE, FUN ENDING
 
@@ -80,6 +82,7 @@ COMMENT ÇA MARCHE
 • Pendant la session, les vidéos qui ne finiraient pas à temps sont masquées, ainsi que les Shorts et les directs. L'autoplay est annulé.
 • Le mode calme (optionnel) masque les commentaires, les suggestions et le chat à côté de la vidéo.
 • Une petite pastille affiche le temps restant.
+• Fonctionne dans Firefox sur ordinateur et sur Android.
 
 UNE FIN DOUCE ET FESTIVE
 
@@ -117,7 +120,7 @@ Extension non affiliée à YouTube, Google ou ClockwiseTV.
 | --- | --- |
 | `storage` | Saves the current session, the user's settings and a local 7-day history of session lengths. Nothing leaves the browser. |
 | `alarms` | Wakes the extension at the session's end time and when the lock ends, to update the toolbar badge and record the session. |
-| Host permission `*://www.youtube.com/*` | The content script runs on YouTube to show the start and end screens, hide videos that would not finish before the end time, and hide comments and suggestions in calm mode. |
+| Host permissions `*://www.youtube.com/*`, `*://m.youtube.com/*` | The content script runs on YouTube (desktop and mobile site) to show the start and end screens, hide videos that would not finish before the end time, and hide comments and suggestions in calm mode. |
 
 **Remote code**: No, I am not using remote code. All scripts are packaged in the extension.
 

@@ -7,7 +7,9 @@
 .jat-active ytm-shorts-lockup-view-model-v2,
 .jat-active grid-shelf-view-model,
 .jat-active ytd-guide-entry-renderer:has(a[title="Shorts"]),
-.jat-active ytd-mini-guide-entry-renderer[aria-label="Shorts"] {
+.jat-active ytd-mini-guide-entry-renderer[aria-label="Shorts"],
+.jat-active ytm-reel-shelf-renderer,
+.jat-active ytm-pivot-bar-item-renderer:has(.pivot-shorts) {
   display: none !important;
 }
 
@@ -17,7 +19,12 @@
 .jat-calm ytd-watch-flexy #secondary #related,
 .jat-calm ytd-watch-flexy ytd-watch-next-secondary-results-renderer,
 .jat-calm ytd-watch-flexy #chat-container,
-.jat-calm ytd-watch-flexy #chat {
+.jat-calm ytd-watch-flexy #chat,
+/* m.youtube.com: the comments teaser, related videos and live chat under the player */
+.jat-calm ytm-watch ytm-item-section-renderer:has(comments-entry-point-teaser-view-model),
+.jat-calm ytm-watch ytm-item-section-renderer[section-identifier="related-items"],
+.jat-calm ytm-watch ytm-comment-section-renderer,
+.jat-calm ytm-watch ytm-live-chat-renderer {
   display: none !important;
 }
 
@@ -75,6 +82,15 @@
   cursor: pointer;
 }
 #jat-toast button:hover { background: #ffe1d8; color: #2b2440; }
+
+/* m.youtube.com has a tab bar at the bottom: sit above it. */
+html:has(ytm-pivot-bar-renderer) #jat-pill,
+html:has(ytm-pivot-bar-renderer) #jat-toast {
+  bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+}
+@media (max-width: 480px) {
+  #jat-toast { left: 12px; right: 12px; max-width: none; }
+}
 
 #jat-screen {
   position: fixed;

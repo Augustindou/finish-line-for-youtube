@@ -5,7 +5,7 @@
 > Ce projet est codé par [Claude](https://claude.ai) (l'IA d'Anthropic), avec Claude Code,
 > à partir des idées et des retours d'Augustin.
 
-Extension pour Firefox / Zen et Chrome : choisis une heure de fin avant d'ouvrir YouTube.
+Extension pour Firefox / Zen (ordinateur et Android) et Chrome : choisis une heure de fin avant d'ouvrir YouTube.
 Seules les vidéos qui finissent à temps s'affichent, puis YouTube fait une pause aussi
 longue que ce que tu as regardé.
 
@@ -58,6 +58,18 @@ L'interface suit la langue du navigateur : anglais ou français.
   Les clés se créent sur https://addons.mozilla.org/developers/addon/api/key/ . Ensuite,
   dans `about:addons`, cliquer sur la roue dentée, puis « Installer un module depuis un
   fichier… », et choisir le `.xpi` signé.
+
+### Firefox pour Android
+
+Fonctionne sur `m.youtube.com`, le site qu'ouvre Firefox pour Android (YouTube Music
+n'est pas touché). L'installer depuis addons.mozilla.org une fois publiée. Pour essayer
+une copie locale sur un téléphone branché en USB, avec le débogage USB activé :
+
+```bash
+npx web-ext run -t firefox-android --android-device=ID_DE_L_APPAREIL
+```
+
+Le popup (session, historique, réglages) est dans le menu de Firefox → Extensions.
 
 ### Chrome / Chromium / Brave
 
