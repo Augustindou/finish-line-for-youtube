@@ -1,0 +1,83 @@
+[data-jat-hidden] { display: none !important; }
+
+/* During a session: no Shorts shelves or entries. */
+.jat-active ytd-rich-shelf-renderer[is-shorts],
+.jat-active ytd-reel-shelf-renderer,
+.jat-active ytm-shorts-lockup-view-model,
+.jat-active ytm-shorts-lockup-view-model-v2,
+.jat-active grid-shelf-view-model,
+.jat-active ytd-guide-entry-renderer:has(a[title="Shorts"]),
+.jat-active ytd-mini-guide-entry-renderer[aria-label="Shorts"] {
+  display: none !important;
+}
+
+/* Calm mode: just the video, no comments, suggestions or live chat next to it. */
+.jat-calm ytd-watch-flexy #comments,
+.jat-calm ytd-watch-flexy ytd-comments,
+.jat-calm ytd-watch-flexy #secondary #related,
+.jat-calm ytd-watch-flexy ytd-watch-next-secondary-results-renderer,
+.jat-calm ytd-watch-flexy #chat-container,
+.jat-calm ytd-watch-flexy #chat {
+  display: none !important;
+}
+
+#jat-pill, #jat-toast {
+  position: fixed;
+  left: 16px;
+  bottom: 16px;
+  z-index: 2147483646;
+  color: #2b2440;
+  font-family: "Nunito", ui-rounded, system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+#jat-pill {
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: #2ec4b6;
+  font-size: 13px;
+  font-weight: 800;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.18);
+  pointer-events: none;
+}
+#jat-pill.late { background: #ffc93c; }
+
+#jat-toast {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  max-width: 360px;
+  padding: 14px 10px 14px 16px;
+  border-radius: 18px;
+  background: #fff7ec;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  box-shadow: 0 5px 0 #ff6b4a, 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+#jat-toast strong { font-weight: 900; }
+#jat-toast .jat-toast-sub {
+  margin-top: 4px;
+  color: #7a7190;
+  font-size: 13px;
+  font-weight: 800;
+}
+#jat-toast button {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: #7a7190;
+  font: 900 18px/1 system-ui, sans-serif;
+  cursor: pointer;
+}
+#jat-toast button:hover { background: #ffe1d8; color: #2b2440; }
+
+#jat-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+}

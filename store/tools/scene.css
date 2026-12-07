@@ -1,0 +1,21 @@
+/* A neutral, made-up video site: no real brand, just enough structure for the extension. */
+html, body { overflow: hidden; }
+body { margin: 0; background: #fff; color: #0f0f0f; font: 14px/1.35 "Roboto", "Noto Sans", system-ui, sans-serif; }
+.top { height: 56px; display: flex; align-items: center; gap: 16px; padding: 0 20px; border-bottom: 1px solid #eee; }
+.top .brand { width: 110px; height: 22px; border-radius: 6px; background: #e9e9e9; }
+.top .search { flex: 1; max-width: 560px; margin: 0 auto; height: 38px; border: 1px solid #ddd; border-radius: 999px; display: flex; align-items: center; padding: 0 18px; color: #666; }
+.top .me { width: 32px; height: 32px; border-radius: 50%; background: #c9b8ff; }
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px 16px; padding: 24px; }
+.thumb { position: relative; aspect-ratio: 16/9; border-radius: 12px; display: grid; place-items: center; font-size: 54px; }
+badge-shape { position: absolute; right: 8px; bottom: 8px; padding: 1px 5px; border-radius: 5px; background: rgba(0,0,0,.8); color: #fff; font-size: 12px; font-weight: 600; }
+.meta { display: flex; gap: 10px; margin-top: 10px; }
+.avatar { flex: none; width: 34px; height: 34px; border-radius: 50%; }
+.title { font-weight: 600; font-size: 15px; }
+.chan { color: #606060; font-size: 13px; margin-top: 2px; }
+ytd-watch-flexy { display: grid; grid-template-columns: 900px 1fr; gap: 24px; padding: 24px; }
+#movie_player { position: relative; aspect-ratio: 16/9; border-radius: 14px; overflow: hidden; display: grid; place-items: center; font-size: 110px; background: linear-gradient(135deg, #2ec4b6, #7c5cff); }
+#movie_player video { display: none; }
+.bar { position: absolute; left: 16px; right: 16px; bottom: 16px; height: 5px; border-radius: 3px; background: rgba(255,255,255,.35); }
+.bar i { display: block; height: 100%; width: 88%; border-radius: 3px; background: #ff6b4a; }
+.wtitle { font-size: 20px; font-weight: 700; margin-top: 14px; }
+#comments, #related { padding: 14px; border-radius: 12px; background: #f2f2f2; color: #666; }

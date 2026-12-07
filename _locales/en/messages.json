@@ -1,0 +1,185 @@
+{
+  "extName": {
+    "message": "Timebox for YouTube"
+  },
+  "extDescription": {
+    "message": "Set an end time: YouTube only shows videos that finish before it, then locks for as long as you watched."
+  },
+  "duration": {
+    "message": "duration"
+  },
+  "endTime": {
+    "message": "end time"
+  },
+  "start": {
+    "message": "Start"
+  },
+  "maxHint": {
+    "message": "$1 at the latest today"
+  },
+  "tooLate": {
+    "message": "Too late: $1 at the latest"
+  },
+  "lockNote": {
+    "message": "Afterwards, YouTube stays locked for just as long."
+  },
+  "startTitle": {
+    "message": "How much YouTube?"
+  },
+  "startDetail": {
+    "message": "Pick an end time: you'll only see videos that finish before it."
+  },
+  "skip": {
+    "message": "continue without a session"
+  },
+  "pillEnds": {
+    "message": "Ends at $1 · $2 left"
+  },
+  "pillOver": {
+    "message": "this video runs $1 over"
+  },
+  "pillGrace": {
+    "message": "you'll get to finish this video"
+  },
+  "pillLast": {
+    "message": "the session ends after this video"
+  },
+  "toastTitle": {
+    "message": "Session's over."
+  },
+  "toastBody": {
+    "message": "Finish this video, then that's it."
+  },
+  "toastUntil": {
+    "message": "$1 at the latest."
+  },
+  "close": {
+    "message": "Close"
+  },
+  "endTitle": {
+    "message": "That's a wrap!"
+  },
+  "endMinutes": {
+    "message": "$1 of YouTube"
+  },
+  "endVideos": {
+    "message": "$1 videos"
+  },
+  "endVideo1": {
+    "message": "1 video"
+  },
+  "ideaIntro": {
+    "message": "What now?"
+  },
+  "idea1": {
+    "message": "Go get some fresh air."
+  },
+  "idea2": {
+    "message": "Drink a big glass of water."
+  },
+  "idea3": {
+    "message": "Text someone you like."
+  },
+  "idea4": {
+    "message": "Tidy up one thing."
+  },
+  "idea5": {
+    "message": "Have a good stretch."
+  },
+  "idea6": {
+    "message": "Read a few pages of a book."
+  },
+  "idea7": {
+    "message": "Draw something terrible (that's the point)."
+  },
+  "idea8": {
+    "message": "Make yourself a nice snack."
+  },
+  "backAt": {
+    "message": "YouTube is back at $1"
+  },
+  "closeTab": {
+    "message": "Close tab"
+  },
+  "closedTitle": {
+    "message": "YouTube is taking a break"
+  },
+  "closedHours": {
+    "message": "It opens again at $1."
+  },
+  "closedBudget": {
+    "message": "Today's $1 is used up. See you tomorrow!"
+  },
+  "shortsTitle": {
+    "message": "No Shorts during a session."
+  },
+  "shortsDetail": {
+    "message": "They never end. Head home and pick a video."
+  },
+  "home": {
+    "message": "Home"
+  },
+  "left": {
+    "message": "left"
+  },
+  "sessionEnd": {
+    "message": "session ends"
+  },
+  "thenLocked": {
+    "message": "then locked until $1"
+  },
+  "endNow": {
+    "message": "End now"
+  },
+  "lockedFor": {
+    "message": "locked for"
+  },
+  "lockEnd": {
+    "message": "YouTube is back"
+  },
+  "endedAt": {
+    "message": "Session ended at $1."
+  },
+  "statsToday": {
+    "message": "Today"
+  },
+  "statsWeek": {
+    "message": "7 days"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "setNearEndA": {
+    "message": "If a video ends with less than"
+  },
+  "setNearEndB": {
+    "message": "min left, the session ends there."
+  },
+  "setGraceA": {
+    "message": "Extra time to finish the current video:"
+  },
+  "setGraceB": {
+    "message": "min"
+  },
+  "setCalm": {
+    "message": "Calm mode: no comments or suggestions next to the video"
+  },
+  "setHoursA": {
+    "message": "YouTube only from"
+  },
+  "setHoursB": {
+    "message": "to"
+  },
+  "setHoursHint": {
+    "message": "(leave empty for any time)"
+  },
+  "setBudgetA": {
+    "message": "Daily maximum:"
+  },
+  "setBudgetB": {
+    "message": "min (0 = unlimited)"
+  },
+  "settingsFrozen": {
+    "message": "The other settings can only change outside a session or a lock."
+  }
+}

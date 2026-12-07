@@ -1,0 +1,185 @@
+{
+  "extName": {
+    "message": "Timebox for YouTube"
+  },
+  "extDescription": {
+    "message": "Choisis une heure de fin : YouTube ne montre que les vidéos qui finissent avant, puis se verrouille aussi longtemps."
+  },
+  "duration": {
+    "message": "durée"
+  },
+  "endTime": {
+    "message": "heure de fin"
+  },
+  "start": {
+    "message": "C'est parti"
+  },
+  "maxHint": {
+    "message": "au plus tard $1 aujourd'hui"
+  },
+  "tooLate": {
+    "message": "Trop tard : $1 au plus tard"
+  },
+  "lockNote": {
+    "message": "Ensuite, YouTube reste verrouillé aussi longtemps."
+  },
+  "startTitle": {
+    "message": "Combien de temps pour YouTube ?"
+  },
+  "startDetail": {
+    "message": "Choisis une heure de fin : tu ne verras que les vidéos qui finissent avant."
+  },
+  "skip": {
+    "message": "continuer sans session"
+  },
+  "pillEnds": {
+    "message": "Fin à $1 · reste $2"
+  },
+  "pillOver": {
+    "message": "cette vidéo dépasse de $1"
+  },
+  "pillGrace": {
+    "message": "tu pourras finir cette vidéo"
+  },
+  "pillLast": {
+    "message": "la session s'arrête après cette vidéo"
+  },
+  "toastTitle": {
+    "message": "La session est finie."
+  },
+  "toastBody": {
+    "message": "Termine cette vidéo, ensuite c'est fini."
+  },
+  "toastUntil": {
+    "message": "Au plus tard à $1."
+  },
+  "close": {
+    "message": "Fermer"
+  },
+  "endTitle": {
+    "message": "Et voilà, c'est fini !"
+  },
+  "endMinutes": {
+    "message": "$1 de YouTube"
+  },
+  "endVideos": {
+    "message": "$1 vidéos"
+  },
+  "endVideo1": {
+    "message": "1 vidéo"
+  },
+  "ideaIntro": {
+    "message": "Et maintenant ?"
+  },
+  "idea1": {
+    "message": "Va prendre l'air cinq minutes."
+  },
+  "idea2": {
+    "message": "Bois un grand verre d'eau."
+  },
+  "idea3": {
+    "message": "Envoie un message à quelqu'un que tu aimes bien."
+  },
+  "idea4": {
+    "message": "Range un truc qui traîne."
+  },
+  "idea5": {
+    "message": "Étire-toi un bon coup."
+  },
+  "idea6": {
+    "message": "Lis quelques pages d'un livre."
+  },
+  "idea7": {
+    "message": "Dessine un truc moche (c'est le but)."
+  },
+  "idea8": {
+    "message": "Prépare-toi un bon goûter."
+  },
+  "backAt": {
+    "message": "YouTube revient à $1"
+  },
+  "closeTab": {
+    "message": "Fermer l'onglet"
+  },
+  "closedTitle": {
+    "message": "YouTube fait une pause"
+  },
+  "closedHours": {
+    "message": "Ça rouvre à $1."
+  },
+  "closedBudget": {
+    "message": "Les $1 du jour sont écoulées. À demain !"
+  },
+  "shortsTitle": {
+    "message": "Pas de Shorts pendant une session."
+  },
+  "shortsDetail": {
+    "message": "Ils n'ont pas de fin. Retourne à l'accueil pour choisir une vidéo."
+  },
+  "home": {
+    "message": "Accueil"
+  },
+  "left": {
+    "message": "reste"
+  },
+  "sessionEnd": {
+    "message": "fin de la session"
+  },
+  "thenLocked": {
+    "message": "puis verrouillé jusqu'à $1"
+  },
+  "endNow": {
+    "message": "Terminer maintenant"
+  },
+  "lockedFor": {
+    "message": "verrouillé encore"
+  },
+  "lockEnd": {
+    "message": "retour de YouTube"
+  },
+  "endedAt": {
+    "message": "Session terminée à $1."
+  },
+  "statsToday": {
+    "message": "Aujourd'hui"
+  },
+  "statsWeek": {
+    "message": "7 jours"
+  },
+  "settings": {
+    "message": "Réglages"
+  },
+  "setNearEndA": {
+    "message": "Si une vidéo finit à moins de"
+  },
+  "setNearEndB": {
+    "message": "min de la fin, la session s'arrête là."
+  },
+  "setGraceA": {
+    "message": "Rab pour finir la vidéo en cours :"
+  },
+  "setGraceB": {
+    "message": "min"
+  },
+  "setCalm": {
+    "message": "Mode calme : ni commentaires ni suggestions à côté de la vidéo"
+  },
+  "setHoursA": {
+    "message": "YouTube seulement de"
+  },
+  "setHoursB": {
+    "message": "à"
+  },
+  "setHoursHint": {
+    "message": "(vide = à toute heure)"
+  },
+  "setBudgetA": {
+    "message": "Maximum par jour :"
+  },
+  "setBudgetB": {
+    "message": "min (0 = illimité)"
+  },
+  "settingsFrozen": {
+    "message": "Les autres réglages ne changent qu'en dehors d'une session ou d'un verrou."
+  }
+}

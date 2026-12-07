@@ -1,0 +1,52 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family: Nunito; src: url(/ext/fonts/nunito.woff2); font-weight: 200 1000; }
+html, body { margin: 0; width: 1280px; height: 800px; overflow: hidden; }
+body { position: relative; background: #fff7ec; font-family: Nunito, sans-serif; color: #2b2440; }
+.blob { position: absolute; border-radius: 50%; filter: blur(2px); opacity: .55; }
+header { position: absolute; left: 0; right: 0; top: 44px; text-align: center; }
+h1 { margin: 0; font-size: 46px; font-weight: 900; letter-spacing: -.5px; }
+p { margin: 8px 0 0; font-size: 21px; font-weight: 700; color: #6b6280; }
+.win { position: absolute; left: 80px; top: 190px; width: 1120px; height: 580px; border-radius: 18px; overflow: hidden; background: #fff; box-shadow: 0 8px 0 #ffcfbf, 0 30px 60px rgba(43,36,64,.18); }
+.chrome { height: 34px; display: flex; align-items: center; gap: 7px; padding: 0 14px; background: #f1ece6; }
+.chrome i { width: 11px; height: 11px; border-radius: 50%; background: #d9d1c8; }
+.win iframe { border: 0; width: 1400px; height: 683px; transform: scale(.8); transform-origin: 0 0; }
+/* popup layout: text on the left, popup card on the right */
+.side header { left: 90px; right: auto; top: 0; bottom: 0; width: 560px; display: flex; flex-direction: column; justify-content: center; text-align: left; }
+.side h1 { font-size: 54px; line-height: 1.08; }
+.side p { font-size: 23px; margin-top: 18px; }
+.pop { position: absolute; right: 120px; top: 50%; width: 300px; transform: translateY(-50%) scale(1.45); transform-origin: right center; border-radius: 14px; overflow: hidden; box-shadow: 0 6px 0 #ffcfbf, 0 24px 50px rgba(43,36,64,.2); background: #fff; }
+.pop iframe { display: block; border: 0; width: 300px; height: 400px; }
+</style></head><body>
+<div class="blob" style="width:420px;height:420px;left:-120px;top:-160px;background:#ffc93c"></div>
+<div class="blob" style="width:360px;height:360px;right:-100px;top:-120px;background:#ff8fb1"></div>
+<div class="blob" style="width:300px;height:300px;right:160px;bottom:-200px;background:#2ec4b6"></div>
+<div class="blob" style="width:260px;height:260px;left:120px;bottom:-170px;background:#7c5cff;opacity:.35"></div>
+<header><h1 id="t"></h1><p id="s"></p></header>
+<script>
+const P = new URLSearchParams(location.search), scene = P.get("scene"), lang = P.get("lang") || "en";
+const COPY = {
+  start: { en: ["Pick an end time before you start", "Set a duration or a time of day. The two stay in sync."], fr: ["Choisis ton heure de fin avant de commencer", "Une durée ou une heure précise : les deux restent liées."] },
+  results: { en: ["Only videos that finish in time", "Longer videos, Shorts and live streams disappear for the session."], fr: ["Seulement les vidéos qui finissent à temps", "Les vidéos trop longues, les Shorts et les directs disparaissent."] },
+  watch: { en: ["Finish the video you're watching", "A few minutes of grace. Calm mode hides comments and suggestions."], fr: ["Finis la vidéo en cours", "Quelques minutes de rab. Le mode calme masque commentaires et suggestions."] },
+  end: { en: ["A fun finish, then a real break", "YouTube stays locked for as long as you watched."], fr: ["Une fin festive, puis une vraie pause", "YouTube reste verrouillé aussi longtemps que tu as regardé."] },
+  popup: { en: ["Your time at a glance", "A 7-day history, opening hours and a daily budget, right from the toolbar."], fr: ["Ton temps en un coup d'œil", "Historique sur 7 jours, plages horaires et budget du jour, depuis la barre d'outils."] },
+};
+const [t, s] = COPY[scene][lang];
+document.getElementById("t").textContent = t;
+document.getElementById("s").textContent = s;
+if (scene === "popup") {
+  document.body.classList.add("side");
+  const box = document.createElement("div"); box.className = "pop";
+  const f = document.createElement("iframe"); f.src = `/popup.html?lang=${lang}`;
+  f.onload = () => setTimeout(() => {
+    const d = f.contentDocument; d.getElementById("settings").open = true;
+    setTimeout(() => { const hgt = d.documentElement.scrollHeight; f.style.height = hgt + "px"; box.style.transform = `translateY(-50%) scale(${Math.min(1.45, 740 / hgt)})`; }, 200);
+  }, 400);
+  box.append(f); document.body.append(box);
+} else {
+  const win = document.createElement("div"); win.className = "win";
+  win.innerHTML = '<div class="chrome"><i></i><i></i><i></i></div>';
+  const f = document.createElement("iframe"); f.src = `/scene.html?scene=${scene}&lang=${lang}`;
+  win.append(f); document.body.append(win);
+}
+</script></body></html>

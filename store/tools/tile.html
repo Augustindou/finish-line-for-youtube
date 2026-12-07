@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family: Nunito; src: url(/ext/fonts/nunito.woff2); font-weight: 200 1000; }
+html, body { margin: 0; overflow: hidden; }
+body { position: relative; background: #fff7ec; font-family: Nunito, sans-serif; color: #2b2440; display: flex; align-items: center; justify-content: center; }
+.blob { position: absolute; border-radius: 50%; opacity: .55; }
+.row { position: relative; display: flex; align-items: center; gap: calc(var(--u) * 1.2); }
+img { width: calc(var(--u) * 5.2); height: calc(var(--u) * 5.2); filter: drop-shadow(0 calc(var(--u) * .25) 0 rgba(0,0,0,.15)); }
+h1 { margin: 0; font-size: calc(var(--u) * 2.1); font-weight: 900; line-height: 1.05; letter-spacing: -.02em; }
+p { margin: calc(var(--u) * .5) 0 0; font-size: calc(var(--u) * .95); font-weight: 800; color: #ff6b4a; }
+</style></head><body>
+<div class="blob" id="b1" style="background:#ffc93c"></div>
+<div class="blob" id="b2" style="background:#ff8fb1"></div>
+<div class="blob" id="b3" style="background:#2ec4b6"></div>
+<div class="row"><img src="/ext/icons/icon.svg"><div><h1>Timebox<br>for YouTube</h1><p id="tag"></p></div></div>
+<script>
+const P = new URLSearchParams(location.search), W = +P.get("w"), H = +P.get("h");
+document.body.style.width = W + "px"; document.body.style.height = H + "px";
+document.body.style.setProperty("--u", Math.min(W / 22, H / 11) + "px");
+document.getElementById("tag").textContent = P.get("lang") === "fr" ? "Choisis l'heure de fin." : "Set an end time.";
+const blob = (id, size, x, y) => Object.assign(document.getElementById(id).style, { width: size + "px", height: size + "px", left: x + "px", top: y + "px" });
+blob("b1", H * 1.1, -H * 0.45, -H * 0.55); blob("b2", H * 0.8, W - H * 0.45, -H * 0.4); blob("b3", H * 0.7, W - H * 0.9, H * 0.7);
+</script></body></html>

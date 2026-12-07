@@ -1,0 +1,67 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main id="free">
+    <div id="picker" class="picker"></div>
+    <p class="note" data-i18n="lockNote"></p>
+  </main>
+
+  <main id="closed" hidden>
+    <div class="emoji">🌙</div>
+    <div class="title" data-i18n="closedTitle"></div>
+    <p class="note" id="closedDetail"></p>
+  </main>
+
+  <main id="running" hidden>
+    <div class="dial" id="runDial">
+      <div class="dial-inner">
+        <div class="duration"><span data-i18n="left"></span> <strong id="left"></strong></div>
+        <div id="runEnd" class="big"></div>
+        <div class="caption" data-i18n="sessionEnd"></div>
+      </div>
+    </div>
+    <p class="note" id="runLock"></p>
+    <button id="stop" class="secondary" data-i18n="endNow"></button>
+  </main>
+
+  <main id="locked" hidden>
+    <div class="dial" id="lockDial">
+      <div class="dial-inner">
+        <div class="duration"><span data-i18n="lockedFor"></span> <strong id="lockLeft"></strong></div>
+        <div id="lockEnd" class="big"></div>
+        <div class="caption" data-i18n="lockEnd"></div>
+      </div>
+    </div>
+    <p class="note" id="endedAt"></p>
+  </main>
+
+  <section id="stats">
+    <div class="totals">
+      <span><span data-i18n="statsToday"></span> <strong id="today"></strong></span>
+      <span><span data-i18n="statsWeek"></span> <strong id="week"></strong></span>
+    </div>
+    <div id="chart"></div>
+  </section>
+
+  <details id="settings">
+    <summary data-i18n="settings"></summary>
+    <label class="check calm"><input id="calm" type="checkbox"> <span data-i18n="setCalm"></span></label>
+    <fieldset id="settingsFields">
+      <label><span data-i18n="setNearEndA"></span> <input id="nearEndMin" type="number" min="0" max="30" step="1"> <span data-i18n="setNearEndB"></span></label>
+      <label><span data-i18n="setGraceA"></span> <input id="graceMin" type="number" min="0" max="30" step="1"> <span data-i18n="setGraceB"></span></label>
+      <label><span data-i18n="setHoursA"></span> <input id="hoursFrom" type="time"> <span data-i18n="setHoursB"></span> <input id="hoursTo" type="time"> <small data-i18n="setHoursHint"></small></label>
+      <label><span data-i18n="setBudgetA"></span> <input id="dailyMin" type="number" min="0" max="1440" step="5"> <span data-i18n="setBudgetB"></span></label>
+    </fieldset>
+    <p id="frozen" class="note" data-i18n="settingsFrozen" hidden></p>
+  </details>
+
+  <script src="common.js"></script>
+  <script src="picker.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
